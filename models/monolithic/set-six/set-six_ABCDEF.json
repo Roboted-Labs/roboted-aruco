@@ -1,0 +1,3008 @@
+{
+  "set": "six",
+  "cube_ids": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E",
+    "F"
+  ],
+  "plates": 1,
+  "cubes": [
+    {
+      "schema": "roboted-aruco/cube-metadata/1",
+      "generator": {
+        "name": "roboted-aruco",
+        "version": "0.1.0"
+      },
+      "status": "CAD-derived reference geometry; not verified against a printed cube",
+      "cube_id": "A",
+      "marker_ids": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "dictionary": "DICT_4X4_50",
+      "coordinate_system": {
+        "origin": "centre of the cube",
+        "units": "mm (corners_mm) and m (corners_m)",
+        "axes": "right-handed; each face's u (marker right) x v (marker up) = outward normal",
+        "pose_convention": "a pose (R, t) maps cube-frame points into the camera frame: p_cam = R @ p_cube + t",
+        "corner_order": [
+          "top_left",
+          "top_right",
+          "bottom_right",
+          "bottom_left"
+        ]
+      },
+      "dimensions_mm": {
+        "cube_edge": 40.0,
+        "marker": 30.0,
+        "white_margin": 5.0,
+        "cell": 5.0,
+        "wall": 2.0,
+        "inlay_depth": 0.6
+      },
+      "construction": "monolithic",
+      "cube_corners_mm": [
+        [
+          -20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          20.0
+        ],
+        [
+          20.0,
+          20.0,
+          20.0
+        ]
+      ],
+      "faces": [
+        {
+          "face": "+Z",
+          "marker_id": 0,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              20.0
+            ],
+            [
+              -15.0,
+              -15.0,
+              20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              0.02
+            ],
+            [
+              -0.015,
+              -0.015,
+              0.02
+            ]
+          ]
+        },
+        {
+          "face": "+X",
+          "marker_id": 1,
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              -15.0
+            ],
+            [
+              20.0,
+              -15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              -0.015
+            ],
+            [
+              0.02,
+              -0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "+Y",
+          "marker_id": 2,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "u_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              -15.0
+            ],
+            [
+              15.0,
+              20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              -0.015
+            ],
+            [
+              0.015,
+              0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-X",
+          "marker_id": 3,
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -20.0,
+              15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              -15.0
+            ],
+            [
+              -20.0,
+              15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.02,
+              0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              -0.015
+            ],
+            [
+              -0.02,
+              0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Y",
+          "marker_id": 4,
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              -15.0
+            ],
+            [
+              -15.0,
+              -20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              -0.015
+            ],
+            [
+              -0.015,
+              -0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Z",
+          "marker_id": 5,
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              15.0,
+              -20.0
+            ],
+            [
+              -15.0,
+              15.0,
+              -20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              0.015,
+              -0.02
+            ],
+            [
+              -0.015,
+              0.015,
+              -0.02
+            ]
+          ]
+        }
+      ],
+      "mass_estimate_g": 21.51,
+      "mass_basis": "geometric volume of printed solids x nominal PLA density (1.24 g/cm3); excludes infill, supports and purge; estimate only"
+    },
+    {
+      "schema": "roboted-aruco/cube-metadata/1",
+      "generator": {
+        "name": "roboted-aruco",
+        "version": "0.1.0"
+      },
+      "status": "CAD-derived reference geometry; not verified against a printed cube",
+      "cube_id": "B",
+      "marker_ids": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "dictionary": "DICT_4X4_50",
+      "coordinate_system": {
+        "origin": "centre of the cube",
+        "units": "mm (corners_mm) and m (corners_m)",
+        "axes": "right-handed; each face's u (marker right) x v (marker up) = outward normal",
+        "pose_convention": "a pose (R, t) maps cube-frame points into the camera frame: p_cam = R @ p_cube + t",
+        "corner_order": [
+          "top_left",
+          "top_right",
+          "bottom_right",
+          "bottom_left"
+        ]
+      },
+      "dimensions_mm": {
+        "cube_edge": 40.0,
+        "marker": 30.0,
+        "white_margin": 5.0,
+        "cell": 5.0,
+        "wall": 2.0,
+        "inlay_depth": 0.6
+      },
+      "construction": "monolithic",
+      "cube_corners_mm": [
+        [
+          -20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          20.0
+        ],
+        [
+          20.0,
+          20.0,
+          20.0
+        ]
+      ],
+      "faces": [
+        {
+          "face": "+Z",
+          "marker_id": 6,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              20.0
+            ],
+            [
+              -15.0,
+              -15.0,
+              20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              0.02
+            ],
+            [
+              -0.015,
+              -0.015,
+              0.02
+            ]
+          ]
+        },
+        {
+          "face": "+X",
+          "marker_id": 7,
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              -15.0
+            ],
+            [
+              20.0,
+              -15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              -0.015
+            ],
+            [
+              0.02,
+              -0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "+Y",
+          "marker_id": 8,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "u_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              -15.0
+            ],
+            [
+              15.0,
+              20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              -0.015
+            ],
+            [
+              0.015,
+              0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-X",
+          "marker_id": 9,
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -20.0,
+              15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              -15.0
+            ],
+            [
+              -20.0,
+              15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.02,
+              0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              -0.015
+            ],
+            [
+              -0.02,
+              0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Y",
+          "marker_id": 10,
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              -15.0
+            ],
+            [
+              -15.0,
+              -20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              -0.015
+            ],
+            [
+              -0.015,
+              -0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Z",
+          "marker_id": 11,
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              15.0,
+              -20.0
+            ],
+            [
+              -15.0,
+              15.0,
+              -20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              0.015,
+              -0.02
+            ],
+            [
+              -0.015,
+              0.015,
+              -0.02
+            ]
+          ]
+        }
+      ],
+      "mass_estimate_g": 21.51,
+      "mass_basis": "geometric volume of printed solids x nominal PLA density (1.24 g/cm3); excludes infill, supports and purge; estimate only"
+    },
+    {
+      "schema": "roboted-aruco/cube-metadata/1",
+      "generator": {
+        "name": "roboted-aruco",
+        "version": "0.1.0"
+      },
+      "status": "CAD-derived reference geometry; not verified against a printed cube",
+      "cube_id": "C",
+      "marker_ids": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "dictionary": "DICT_4X4_50",
+      "coordinate_system": {
+        "origin": "centre of the cube",
+        "units": "mm (corners_mm) and m (corners_m)",
+        "axes": "right-handed; each face's u (marker right) x v (marker up) = outward normal",
+        "pose_convention": "a pose (R, t) maps cube-frame points into the camera frame: p_cam = R @ p_cube + t",
+        "corner_order": [
+          "top_left",
+          "top_right",
+          "bottom_right",
+          "bottom_left"
+        ]
+      },
+      "dimensions_mm": {
+        "cube_edge": 40.0,
+        "marker": 30.0,
+        "white_margin": 5.0,
+        "cell": 5.0,
+        "wall": 2.0,
+        "inlay_depth": 0.6
+      },
+      "construction": "monolithic",
+      "cube_corners_mm": [
+        [
+          -20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          20.0
+        ],
+        [
+          20.0,
+          20.0,
+          20.0
+        ]
+      ],
+      "faces": [
+        {
+          "face": "+Z",
+          "marker_id": 12,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              20.0
+            ],
+            [
+              -15.0,
+              -15.0,
+              20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              0.02
+            ],
+            [
+              -0.015,
+              -0.015,
+              0.02
+            ]
+          ]
+        },
+        {
+          "face": "+X",
+          "marker_id": 13,
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              -15.0
+            ],
+            [
+              20.0,
+              -15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              -0.015
+            ],
+            [
+              0.02,
+              -0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "+Y",
+          "marker_id": 14,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "u_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              -15.0
+            ],
+            [
+              15.0,
+              20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              -0.015
+            ],
+            [
+              0.015,
+              0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-X",
+          "marker_id": 15,
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -20.0,
+              15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              -15.0
+            ],
+            [
+              -20.0,
+              15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.02,
+              0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              -0.015
+            ],
+            [
+              -0.02,
+              0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Y",
+          "marker_id": 16,
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              -15.0
+            ],
+            [
+              -15.0,
+              -20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              -0.015
+            ],
+            [
+              -0.015,
+              -0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Z",
+          "marker_id": 17,
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              15.0,
+              -20.0
+            ],
+            [
+              -15.0,
+              15.0,
+              -20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              0.015,
+              -0.02
+            ],
+            [
+              -0.015,
+              0.015,
+              -0.02
+            ]
+          ]
+        }
+      ],
+      "mass_estimate_g": 21.51,
+      "mass_basis": "geometric volume of printed solids x nominal PLA density (1.24 g/cm3); excludes infill, supports and purge; estimate only"
+    },
+    {
+      "schema": "roboted-aruco/cube-metadata/1",
+      "generator": {
+        "name": "roboted-aruco",
+        "version": "0.1.0"
+      },
+      "status": "CAD-derived reference geometry; not verified against a printed cube",
+      "cube_id": "D",
+      "marker_ids": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "dictionary": "DICT_4X4_50",
+      "coordinate_system": {
+        "origin": "centre of the cube",
+        "units": "mm (corners_mm) and m (corners_m)",
+        "axes": "right-handed; each face's u (marker right) x v (marker up) = outward normal",
+        "pose_convention": "a pose (R, t) maps cube-frame points into the camera frame: p_cam = R @ p_cube + t",
+        "corner_order": [
+          "top_left",
+          "top_right",
+          "bottom_right",
+          "bottom_left"
+        ]
+      },
+      "dimensions_mm": {
+        "cube_edge": 40.0,
+        "marker": 30.0,
+        "white_margin": 5.0,
+        "cell": 5.0,
+        "wall": 2.0,
+        "inlay_depth": 0.6
+      },
+      "construction": "monolithic",
+      "cube_corners_mm": [
+        [
+          -20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          20.0
+        ],
+        [
+          20.0,
+          20.0,
+          20.0
+        ]
+      ],
+      "faces": [
+        {
+          "face": "+Z",
+          "marker_id": 18,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              20.0
+            ],
+            [
+              -15.0,
+              -15.0,
+              20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              0.02
+            ],
+            [
+              -0.015,
+              -0.015,
+              0.02
+            ]
+          ]
+        },
+        {
+          "face": "+X",
+          "marker_id": 19,
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              -15.0
+            ],
+            [
+              20.0,
+              -15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              -0.015
+            ],
+            [
+              0.02,
+              -0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "+Y",
+          "marker_id": 20,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "u_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              -15.0
+            ],
+            [
+              15.0,
+              20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              -0.015
+            ],
+            [
+              0.015,
+              0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-X",
+          "marker_id": 21,
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -20.0,
+              15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              -15.0
+            ],
+            [
+              -20.0,
+              15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.02,
+              0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              -0.015
+            ],
+            [
+              -0.02,
+              0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Y",
+          "marker_id": 22,
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              -15.0
+            ],
+            [
+              -15.0,
+              -20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              -0.015
+            ],
+            [
+              -0.015,
+              -0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Z",
+          "marker_id": 23,
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              15.0,
+              -20.0
+            ],
+            [
+              -15.0,
+              15.0,
+              -20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              0.015,
+              -0.02
+            ],
+            [
+              -0.015,
+              0.015,
+              -0.02
+            ]
+          ]
+        }
+      ],
+      "mass_estimate_g": 21.51,
+      "mass_basis": "geometric volume of printed solids x nominal PLA density (1.24 g/cm3); excludes infill, supports and purge; estimate only"
+    },
+    {
+      "schema": "roboted-aruco/cube-metadata/1",
+      "generator": {
+        "name": "roboted-aruco",
+        "version": "0.1.0"
+      },
+      "status": "CAD-derived reference geometry; not verified against a printed cube",
+      "cube_id": "E",
+      "marker_ids": [
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "dictionary": "DICT_4X4_50",
+      "coordinate_system": {
+        "origin": "centre of the cube",
+        "units": "mm (corners_mm) and m (corners_m)",
+        "axes": "right-handed; each face's u (marker right) x v (marker up) = outward normal",
+        "pose_convention": "a pose (R, t) maps cube-frame points into the camera frame: p_cam = R @ p_cube + t",
+        "corner_order": [
+          "top_left",
+          "top_right",
+          "bottom_right",
+          "bottom_left"
+        ]
+      },
+      "dimensions_mm": {
+        "cube_edge": 40.0,
+        "marker": 30.0,
+        "white_margin": 5.0,
+        "cell": 5.0,
+        "wall": 2.0,
+        "inlay_depth": 0.6
+      },
+      "construction": "monolithic",
+      "cube_corners_mm": [
+        [
+          -20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          20.0
+        ],
+        [
+          20.0,
+          20.0,
+          20.0
+        ]
+      ],
+      "faces": [
+        {
+          "face": "+Z",
+          "marker_id": 24,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              20.0
+            ],
+            [
+              -15.0,
+              -15.0,
+              20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              0.02
+            ],
+            [
+              -0.015,
+              -0.015,
+              0.02
+            ]
+          ]
+        },
+        {
+          "face": "+X",
+          "marker_id": 25,
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              -15.0
+            ],
+            [
+              20.0,
+              -15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              -0.015
+            ],
+            [
+              0.02,
+              -0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "+Y",
+          "marker_id": 26,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "u_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              -15.0
+            ],
+            [
+              15.0,
+              20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              -0.015
+            ],
+            [
+              0.015,
+              0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-X",
+          "marker_id": 27,
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -20.0,
+              15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              -15.0
+            ],
+            [
+              -20.0,
+              15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.02,
+              0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              -0.015
+            ],
+            [
+              -0.02,
+              0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Y",
+          "marker_id": 28,
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              -15.0
+            ],
+            [
+              -15.0,
+              -20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              -0.015
+            ],
+            [
+              -0.015,
+              -0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Z",
+          "marker_id": 29,
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              15.0,
+              -20.0
+            ],
+            [
+              -15.0,
+              15.0,
+              -20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              0.015,
+              -0.02
+            ],
+            [
+              -0.015,
+              0.015,
+              -0.02
+            ]
+          ]
+        }
+      ],
+      "mass_estimate_g": 21.51,
+      "mass_basis": "geometric volume of printed solids x nominal PLA density (1.24 g/cm3); excludes infill, supports and purge; estimate only"
+    },
+    {
+      "schema": "roboted-aruco/cube-metadata/1",
+      "generator": {
+        "name": "roboted-aruco",
+        "version": "0.1.0"
+      },
+      "status": "CAD-derived reference geometry; not verified against a printed cube",
+      "cube_id": "F",
+      "marker_ids": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35
+      ],
+      "dictionary": "DICT_4X4_50",
+      "coordinate_system": {
+        "origin": "centre of the cube",
+        "units": "mm (corners_mm) and m (corners_m)",
+        "axes": "right-handed; each face's u (marker right) x v (marker up) = outward normal",
+        "pose_convention": "a pose (R, t) maps cube-frame points into the camera frame: p_cam = R @ p_cube + t",
+        "corner_order": [
+          "top_left",
+          "top_right",
+          "bottom_right",
+          "bottom_left"
+        ]
+      },
+      "dimensions_mm": {
+        "cube_edge": 40.0,
+        "marker": 30.0,
+        "white_margin": 5.0,
+        "cell": 5.0,
+        "wall": 2.0,
+        "inlay_depth": 0.6
+      },
+      "construction": "monolithic",
+      "cube_corners_mm": [
+        [
+          -20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          20.0,
+          20.0,
+          -20.0
+        ],
+        [
+          -20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          20.0,
+          -20.0,
+          20.0
+        ],
+        [
+          -20.0,
+          20.0,
+          20.0
+        ],
+        [
+          20.0,
+          20.0,
+          20.0
+        ]
+      ],
+      "faces": [
+        {
+          "face": "+Z",
+          "marker_id": 30,
+          "normal": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              15.0,
+              20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              20.0
+            ],
+            [
+              -15.0,
+              -15.0,
+              20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              0.015,
+              0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              0.02
+            ],
+            [
+              -0.015,
+              -0.015,
+              0.02
+            ]
+          ]
+        },
+        {
+          "face": "+X",
+          "marker_id": 31,
+          "normal": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              15.0
+            ],
+            [
+              20.0,
+              15.0,
+              -15.0
+            ],
+            [
+              20.0,
+              -15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              0.015
+            ],
+            [
+              0.02,
+              0.015,
+              -0.015
+            ],
+            [
+              0.02,
+              -0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "+Y",
+          "marker_id": 32,
+          "normal": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "u_axis": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              15.0
+            ],
+            [
+              -15.0,
+              20.0,
+              -15.0
+            ],
+            [
+              15.0,
+              20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              0.015
+            ],
+            [
+              -0.015,
+              0.02,
+              -0.015
+            ],
+            [
+              0.015,
+              0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-X",
+          "marker_id": 33,
+          "normal": [
+            -1.0,
+            0.0,
+            0.0
+          ],
+          "u_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -20.0,
+              15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              15.0
+            ],
+            [
+              -20.0,
+              -15.0,
+              -15.0
+            ],
+            [
+              -20.0,
+              15.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.02,
+              0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              0.015
+            ],
+            [
+              -0.02,
+              -0.015,
+              -0.015
+            ],
+            [
+              -0.02,
+              0.015,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Y",
+          "marker_id": 34,
+          "normal": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              15.0
+            ],
+            [
+              15.0,
+              -20.0,
+              -15.0
+            ],
+            [
+              -15.0,
+              -20.0,
+              -15.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              0.015
+            ],
+            [
+              0.015,
+              -0.02,
+              -0.015
+            ],
+            [
+              -0.015,
+              -0.02,
+              -0.015
+            ]
+          ]
+        },
+        {
+          "face": "-Z",
+          "marker_id": 35,
+          "normal": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            -1.0,
+            0.0
+          ],
+          "corner_order": [
+            "top_left",
+            "top_right",
+            "bottom_right",
+            "bottom_left"
+          ],
+          "corners_mm": [
+            [
+              -15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              -15.0,
+              -20.0
+            ],
+            [
+              15.0,
+              15.0,
+              -20.0
+            ],
+            [
+              -15.0,
+              15.0,
+              -20.0
+            ]
+          ],
+          "corners_m": [
+            [
+              -0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              -0.015,
+              -0.02
+            ],
+            [
+              0.015,
+              0.015,
+              -0.02
+            ],
+            [
+              -0.015,
+              0.015,
+              -0.02
+            ]
+          ]
+        }
+      ],
+      "mass_estimate_g": 21.51,
+      "mass_basis": "geometric volume of printed solids x nominal PLA density (1.24 g/cm3); excludes infill, supports and purge; estimate only"
+    }
+  ]
+}

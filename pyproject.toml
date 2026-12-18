@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "roboted-aruco"
+version = "0.1.0"
+description = "Parametric ArUco tracking cubes for RobotEd: CAD generation, camera calibration, 6-DoF cube tracking and robot integration helpers."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "RobotEd / Lehrshare GmbH" }]
+keywords = ["aruco", "pose-estimation", "robotics", "3d-printing", "opencv"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+]
+dependencies = [
+    "numpy>=1.24",
+    "opencv-python>=4.8",
+]
+
+[project.optional-dependencies]
+# CAD generation (STEP, STL and 3MF export). CadQuery is large, so it is optional.
+cad = ["cadquery>=2.4"]
+dev = ["pytest>=8", "pytest-timeout>=2"]
+
+[project.scripts]
+roboted-aruco = "roboted_aruco.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+roboted_aruco = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501"]

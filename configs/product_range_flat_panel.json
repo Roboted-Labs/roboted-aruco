@@ -1,0 +1,18 @@
+{
+  "description": "Same range as product_range.json, built as six flat plates per cube for flat printing.",
+  "edge_mm": 40,
+  "marker_mm": 30,
+  "wall_mm": 2.0,
+  "inlay_depth_mm": 0.6,
+  "dictionary": "DICT_4X4_50",
+  "construction": "flat-panel",
+  "density_g_cm3": 1.24,
+  "cubes": {
+    "A": [0, 1, 2, 3, 4, 5],
+    "B": [6, 7, 8, 9, 10, 11],
+    "C": [12, 13, 14, 15, 16, 17],
+    "D": [18, 19, 20, 21, 22, 23],
+    "E": [24, 25, 26, 27, 28, 29],
+    "F": [30, 31, 32, 33, 34, 35]
+  }
+}
